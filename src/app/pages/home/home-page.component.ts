@@ -47,12 +47,6 @@ import {
           <h1 class="headline">{{ 'home.headline' | t }}</h1>
           <p class="tagline">{{ 'home.tagline' | t }}</p>
 
-          <a class="xmas-ribbon" routerLink="/navidad" [attr.aria-label]="'home.xmasRibbon' | t">
-            <span class="xmas-ribbon-icon" aria-hidden="true">🎄</span>
-            <span class="xmas-ribbon-text">{{ 'home.xmasRibbon' | t }}</span>
-            <span class="xmas-ribbon-arrow" aria-hidden="true">→</span>
-          </a>
-
           <div class="hero-actions">
             <a class="btn-primary" routerLink="/carta">{{ 'home.ctaMenu' | t }}</a>
             <a class="btn-outline" routerLink="/contacto">{{ 'home.ctaContact' | t }}</a>

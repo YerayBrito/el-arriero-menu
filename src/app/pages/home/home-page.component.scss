@@ -266,56 +266,6 @@
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
 }
 
-/* Ribbon destacado de Navidad, dentro de la tarjeta del hero */
-.xmas-ribbon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  max-width: 100%;
-  margin-top: clamp(14px, 2.5vw, 18px);
-  padding: 10px 18px;
-  border-radius: 999px;
-  text-decoration: none;
-  background: linear-gradient(120deg, #7a2a1f 0%, #9c3a24 55%, #b8892e 140%);
-  box-shadow: 0 8px 22px rgba(90, 30, 20, 0.25);
-  border: 1px solid rgba(255, 235, 210, 0.3);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-
-  &:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 12px 28px rgba(90, 30, 20, 0.3);
-  }
-}
-
-.xmas-ribbon-icon {
-  font-size: 16px;
-  line-height: 1;
-  flex-shrink: 0;
-}
-
-.xmas-ribbon-text {
-  font-family: var(--font-display);
-  font-size: clamp(11px, 1.8vw, 12.5px);
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  color: #fffaf5;
-  white-space: normal;
-  text-align: center;
-}
-
-.xmas-ribbon-arrow {
-  flex-shrink: 0;
-  font-size: 13px;
-  color: #fff8ec;
-}
-
-@media (max-width: 420px) {
-  .xmas-ribbon-text {
-    font-size: 11px;
-  }
-}
-
 /* Franja informativa bajo el hero */
 .home-strip {
   background: linear-gradient(180deg, rgba(255, 252, 248, 0.6) 0%, transparent 100%);
